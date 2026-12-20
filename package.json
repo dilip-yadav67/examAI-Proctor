@@ -1,0 +1,34 @@
+{
+  "name": "examai-portal",
+  "version": "1.0.0",
+  "description": "AI exam portal: syllabus PDF -> AI-generated exam, with on-device AI proctoring",
+  "main": "server.js",
+  "scripts": {
+    "postinstall": "vite build",
+    "build": "vite build",
+    "start": "node server.js",
+    "dev:server": "node --watch server.js",
+    "dev:client": "vite"
+  },
+  "dependencies": {
+    "@codemirror/lang-javascript": "^6.2.5",
+    "@codemirror/lang-python": "^6.2.1",
+    "@codemirror/theme-one-dark": "^6.1.3",
+    "@uiw/react-codemirror": "^4.25.15",
+    "@vladmandic/face-api": "^1.7.15",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "multer": "^2.5.0",
+    "pdf-parse": "^1.1.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.4"
+  }
+}
